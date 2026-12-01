@@ -15,7 +15,20 @@ fn main() -> anyhow::Result<()> {
     let third_number = number_groups[2][0];
     let answer = first_number * second_number * third_number;
 
+    // --- First Answer ---
+
     println!("The first anwser is: {}", answer);
+
+    // --- Second Answer ---
+
+    number_groups.sort_unstable_by_key(|s| s.len());
+
+    let first_number = number_groups[0][0];
+    let second_number = number_groups[1][0];
+    let third_number = number_groups[2][0];
+    let answer = first_number * second_number * third_number;
+
+    println!("The second anwser is: {}", answer);
 
     Ok(())
 }
